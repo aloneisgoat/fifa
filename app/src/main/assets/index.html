@@ -1,87 +1,63 @@
-El Clásico 3D — 720p Mouse Camera Edition
-EL CLÁSICO720P RENDER · MOUSE CAMERA · MADRID VS BARÇA
-RMREAL MADRID
-0:0
-00:00
-BARCELONAFCB
-YOUR CONTROLS
-MoveW A S D
-View / aimMOUSE
-ShootLEFT CLICK
-PassE
-SprintSHIFT
-Switch playerQ
-Release mouseESC
-Kylian Mbappé
-REAL MADRID · FORWARD
-MATCH STARTED
-MOUSE LOOK READY · LEFT CLICK TO SHOOT
-CAMERA: FOLLOWSHADOWS: HIGH · 720PPAUSEFULLSCREEN
-▲◀▶▼
-SPRINTPASSSHOOT
-EC
-EL CLÁSICOFOOTBALL 3D
-EXHIBITION MATCH · MATCH ENGINE 720P
-PC · BROWSER EDITION
-THE BIGGEST RIVALRY IN FOOTBALL
-EL
-CLÁSICO3D
-THE RIVALRY RETURNS.
-Take the pitch as Kylian Mbappé. Play the match, beat the Barça defence and write your own El Clásico moment.
-● 3D STADIUM● AI OPPONENTS● MOUSE AIM
-▶PLAY GAMEREAL MADRID VS BARCELONA↗
-⚙   SETTINGS
-?   HOW TO PLAY
-PRESS PLAY TO ENTER THE STADIUM · ESC UNLOCKS YOUR MOUSE
-FEATURED FIXTURE01 / 01
-FRIENDLY · MATCH DAY
-RM
-REAL
-MADRID
-VS
-FCB
-FC
-BARCELONA
-VENUESANTIAGO BERNABÉU
-GAME MODEEXHIBITION
-9
-YOUR STAR PLAYERKYLIAN MBAPPÉREAL MADRID · FORWARD
-★  92
-● READY TO PLAY90 MIN MATCH
-PERSONALISE YOUR MATCH
-GAME SETTINGS
-Choose how El Clásico looks and feels on your PC.
-Graphics qualityHigher shadows need a stronger GPU.BalancedHighUltra
-Camera viewFollow your player or use a wide view.FollowWide
-Mouse sensitivityAdjust how quickly the camera turns.23
-DisplayGame render target and browser display.HD · 720P
-← BACKPLAY GAME  →
-MASTER THE CONTROLS
-HOW TO PLAY
-Keyboard movement. Mouse-controlled camera. Left-click shooting.
-⌨
-MOVEW A S D
-W A S D
-◉
-LOOK / AIMRotate your view
-MOUSE
-◉
-SHOOTFire towards your aim
-LEFT CLICK
-➤
-PASSFind a teammate
-E
-»
-SPRINTRun faster
-SHIFT
-⇄
-SWITCH PLAYERChoose nearest player
-Q
-← BACKGOT IT · PLAY  →
-EL CLÁSICO 3D · FAN-MADE BROWSER FOOTBALLWASD · MOUSE LOOK · LEFT CLICK TO SHOOT
-MATCH PAUSED
-TAKE A BREATHER.
-Your El Clásico match is paused.
-▶RESUME MATCHBACK TO THE PITCH↗
-RETURN TO MAIN MENU
-Press P to pause or resume at any time.
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#07111d"><title>El Clásico 3D</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07111d;color:white;font-family:system-ui,Arial;touch-action:none}#game{position:fixed;inset:0}canvas{display:block;width:100%;height:100%}
+#hud{position:fixed;top:10px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 13px;background:#07111ddd;border:1px solid #ffffff30;border-radius:14px;font-size:11px;font-weight:900;letter-spacing:.06em;z-index:2;white-space:nowrap}#hud b{font-size:22px;color:#f2d486}#clock{color:#d6e1ee;font-size:10px}
+#menu,#pause{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:20px;background:linear-gradient(120deg,#07111df2,#07111dbb),radial-gradient(circle at 75% 40%,#b78d382e,transparent 45%)}.card{width:min(480px,100%);padding:28px;text-align:center;border:1px solid #ffffff35;border-radius:22px;background:#0b1728ee;box-shadow:0 20px 80px #0009}.eyebrow{font-size:10px;color:#e8c875;letter-spacing:.25em;font-weight:900}.card h1{font-size:clamp(42px,10vw,68px);line-height:.9;letter-spacing:-.06em;margin:18px 0}.card p{color:#b6c5d7;font-size:13px;line-height:1.55}.teams{display:flex;align-items:center;justify-content:center;gap:20px;margin:22px 0;font-weight:900}.crest{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;font-size:13px;border:2px solid #ffffff77}.rm{background:linear-gradient(135deg,#fff,#d9b75e);color:#17202d}.bar{background:linear-gradient(90deg,#183878 50%,#9c2342 50%)}button{border:0;color:#101722;font-weight:1000;letter-spacing:.08em;border-radius:12px;padding:14px 18px;background:linear-gradient(135deg,#f3dc9a,#d1a347);font-size:12px}button:active{transform:scale(.97)}.secondary{background:#ffffff18;color:white;border:1px solid #ffffff35}.hidden{display:none!important}
+#mobile{position:fixed;z-index:3;left:14px;right:14px;bottom:14px;display:flex;align-items:end;justify-content:space-between;pointer-events:none}#joy{width:138px;height:138px;border-radius:50%;border:1px solid #ffffff66;background:#07111d88;pointer-events:auto;position:relative;touch-action:none}#knob{position:absolute;width:56px;height:56px;left:40px;top:40px;border-radius:50%;background:#d6b86cdd;border:2px solid #fff9;box-shadow:0 3px 15px #0008}#buttons{display:grid;grid-template-columns:repeat(2,70px);gap:8px;pointer-events:auto}#buttons button{min-height:55px;padding:8px;background:#07111de8;color:white;border:1px solid #ffffff55}#buttons #shoot{grid-column:2;grid-row:1/3;border-radius:50%;height:78px;background:#a82b3b;font-size:13px}#topActions{position:fixed;z-index:3;right:10px;top:64px;display:flex;gap:6px}#topActions button{font-size:9px;padding:8px 10px;background:#07111ddd;color:white;border:1px solid #ffffff40}#hint{position:fixed;z-index:2;left:50%;bottom:8px;transform:translateX(-50%);font-size:9px;color:#ffffffa0;white-space:nowrap}
+@media(min-width:850px){#mobile{opacity:.75}}
+</style></head><body><div id="game"></div>
+<div id="hud"><span>REAL MADRID</span><b id="score">0 : 0</b><span>BARCELONA</span><span id="clock">00:00</span></div>
+<div id="topActions"><button id="pauseBtn">PAUSE</button><button id="camBtn">CAMERA</button></div>
+<div id="mobile"><div id="joy"><div id="knob"></div></div><div id="buttons"><button id="sprint">SPRINT</button><button id="pass">PASS</button><button id="shoot">SHOOT</button><button id="switch">SWITCH</button></div></div><div id="hint">LEFT JOYSTICK · DRAG PITCH TO AIM · SHOOT / PASS</div>
+<div id="menu"><div class="card"><div class="eyebrow">THE BIGGEST RIVALRY IN FOOTBALL</div><h1>EL CLÁSICO<br>3D</h1><p>Take the pitch as Kylian Mbappé. Beat the Barça defence in a 3D stadium packed with cheering fans.</p><div class="teams"><div><span class="crest rm">RM</span><br>REAL MADRID</div><b>VS</b><div><span class="crest bar">FCB</span><br>BARCELONA</div></div><button id="play">▶ &nbsp; KICK OFF</button><p class="eyebrow">3D STADIUM · AI PLAYERS · MOBILE CONTROLS</p></div></div>
+<div id="pause" class="hidden"><div class="card"><div class="eyebrow">MATCH PAUSED</div><h1>TAKE A BREATHER</h1><button id="resume">RESUME MATCH</button><br><br><button class="secondary" id="home">MAIN MENU</button></div></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x8193a6);scene.fog=new THREE.Fog(0x8193a6,90,180);
+const camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.1,250);
+const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;document.querySelector('#game').appendChild(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xdceaff,0x29432e,1.6));const sun=new THREE.DirectionalLight(0xffedcf,2.3);sun.position.set(-30,55,25);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
+const mat=(c,r=.75)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
+const box=(w,h,d,m,x,y,z)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;scene.add(o);return o};
+box(80,1,120,mat(0x202a2c),0,-.8,0);
+const turf= new THREE.Mesh(new THREE.PlaneGeometry(68,106),mat(0x347744,1));turf.rotation.x=-Math.PI/2;turf.position.y=-.27;turf.receiveShadow=true;scene.add(turf);
+for(let i=0;i<14;i++){const stripe=new THREE.Mesh(new THREE.PlaneGeometry(68,7.57),mat(i%2?0x397e48:0x347443,1));stripe.rotation.x=-Math.PI/2;stripe.position.set(0,-.25,-49.5+i*7.5);scene.add(stripe)}
+const lineMat=new THREE.MeshBasicMaterial({color:0xf4f2e8});function line(x1,z1,x2,z2,w=.13){const dx=x2-x1,dz=z2-z1,l=Math.hypot(dx,dz),o=new THREE.Mesh(new THREE.BoxGeometry(w,.03,l),lineMat);o.position.set((x1+x2)/2,-.1,(z1+z2)/2);o.rotation.y=Math.atan2(dx,dz);scene.add(o)}
+line(-34,-53,34,-53);line(-34,53,34,53);line(-34,-53,-34,53);line(34,-53,34,53);line(-34,0,34,0);line(-20,-36,20,-36);line(-20,36,20,36);line(-20,-53,20,-53);line(-20,53,20,53);
+const circle=new THREE.Mesh(new THREE.TorusGeometry(9.15,.07,6,80),lineMat);circle.rotation.x=Math.PI/2;circle.position.y=-.08;scene.add(circle);
+function goal(z,dir){for(const [x,y,zz,w,h,d] of [[-3.7,1.3,z+dir*1.1,.18,2.6,.18],[3.7,1.3,z+dir*1.1,.18,2.6,.18],[0,2.6,z+dir*1.1,7.5,.18,.18]])box(w,h,d,mat(0xf4f4f4),x,y,zz);const net=new THREE.Mesh(new THREE.BoxGeometry(7.4,2.5,2.2),new THREE.MeshBasicMaterial({color:0xffffff,wireframe:true,transparent:true,opacity:.18}));net.position.set(0,1.25,z+dir*2.1);scene.add(net)}goal(-53,-1);goal(53,1);
+// Stadium tiers and roof
+for(let i=0;i<13;i++){let y=.4+i*.68,o=37+i*.95;box(12,.65,112,mat(i%2?0x29384c:0x39485b),-o,y,0);box(12,.65,112,mat(i%2?0x39485b:0x29384c),o,y,0);box(92,.65,12,mat(0x29384c),0,y,-59-i*.8);box(92,.65,12,mat(0x39485b),0,y,59+i*.8)}
+box(14,1,118,mat(0x172435),-51,15,0);box(14,1,118,mat(0x172435),51,15,0);box(104,1,14,mat(0x172435),0,15,-70);box(104,1,14,mat(0x172435),0,15,70);
+for(let x of [-46,46]){const l=new THREE.SpotLight(0xfff1d4,75,120,Math.PI/3,.5);l.position.set(x,18,0);l.target.position.set(0,0,0);scene.add(l,l.target)}
+// Thousands of coloured crowd seats and tiny animated supporters.
+const crowdGeo=new THREE.BoxGeometry(.32,.42,.25),crowdMat=new THREE.MeshStandardMaterial({color:0xffffff,vertexColors:true});const crowd=new THREE.InstancedMesh(crowdGeo,crowdMat,3600);const dummy=new THREE.Object3D(),colors=[0xe5e8ec,0x263d76,0x9d2748,0xd4b66c,0x506e59];let ci=0;for(let side=0;side<4;side++)for(let i=0;i<900;i++){let row=1+Math.floor(Math.random()*12),y=.7+row*.68,x,z;if(side<2){x=(side?1:-1)*(38+row*.95);z=(Math.random()-.5)*108}else{x=(Math.random()-.5)*88;z=(side===2?-1:1)*(60+row*.8)}dummy.position.set(x,y,z);dummy.rotation.y=Math.random()*6.28;dummy.scale.setScalar(.8+Math.random()*.6);dummy.updateMatrix();crowd.setMatrixAt(ci,dummy.matrix);crowd.setColorAt(ci,new THREE.Color(colors[Math.floor(Math.random()*colors.length)]));ci++}scene.add(crowd);
+// Human-shaped footballers
+const players=[];const skin=mat(0xb77c5a),white=mat(0xf2f0e9),blue=mat(0x193c82),red=mat(0x9e2444),shortW=mat(0xe1e3e5),shortB=mat(0x172c5b);
+function player(team,x,z,name,role='MID'){const root=new THREE.Group();root.position.set(x,0,z);scene.add(root);const home={x,z};const shirt=team==='rm'?white:blue,shorts=team==='rm'?shortW:shortB;const body=new THREE.Mesh(new THREE.CapsuleGeometry(.32,.62,4,8),shirt);body.position.y=1.25;body.castShadow=true;root.add(body);const chest=new THREE.Mesh(new THREE.BoxGeometry(.55,.48,.12),team==='rm'?white:red);chest.position.set(0,1.35,.04);root.add(chest);const head=new THREE.Mesh(new THREE.SphereGeometry(.22,16,12),skin);head.position.y=1.98;head.castShadow=true;root.add(head);const hair=new THREE.Mesh(new THREE.SphereGeometry(.225,12,8,0,Math.PI*2,0,Math.PI*.55),mat(0x241b17));hair.position.y=2.08;root.add(hair);const legs=[];for(let s of [-1,1]){const leg=new THREE.Mesh(new THREE.CapsuleGeometry(.105,.48,3,7),shorts);leg.position.set(s*.17,.55,0);root.add(leg);legs.push(leg);const sock=new THREE.Mesh(new THREE.CylinderGeometry(.09,.1,.28,8),team==='rm'?white:red);sock.position.set(s*.17,.24,0);root.add(sock);const boot=new THREE.Mesh(new THREE.BoxGeometry(.16,.1,.29),mat(0x16191e));boot.position.set(s*.17,.08,-.09);root.add(boot)}const arms=[];for(let s of [-1,1]){const a=new THREE.Mesh(new THREE.CapsuleGeometry(.085,.46,3,7),skin);a.position.set(s*.42,1.34,0);a.rotation.z=s*.12;root.add(a);arms.push(a)}const ring=new THREE.Mesh(new THREE.TorusGeometry(.48,.035,6,28),new THREE.MeshBasicMaterial({color:team==='rm'?0xf1d37b:0x65b7ff}));ring.rotation.x=Math.PI/2;ring.position.y=.04;root.add(ring);const p={root,team,name,role,home,legs,arms,phase:Math.random()*8,yaw:0};players.push(p);return p}
+const formation=[[-18,-24,'Vini Jr'],[-7,-30,'Bellingham'],[8,-28,'Valverde'],[20,-20,'Rodrygo'],[-18,-7,'Mendy'],[0,-10,'Mbappé'],[18,-7,'Carvajal'],[0,-45,'Courtois','GK']];
+formation.forEach((v,i)=>player('rm',v[0],v[1],v[2],v[3]||'MID'));const active=players[5];
+[[-17,22,'Raphinha'],[-7,29,'Pedri'],[7,27,'Gavi'],[19,20,'Yamal'],[-18,8,'Balde'],[0,12,'Lewandowski'],[18,8,'Koundé'],[0,45,'Ter Stegen','GK']].forEach(v=>player('bar',v[0],v[1],v[2],v[3]||'MID'));
+const ball=new THREE.Group();const sphere=new THREE.Mesh(new THREE.SphereGeometry(.23,24,18),mat(0xf5f3e9,.4));sphere.castShadow=true;ball.add(sphere);for(let i=0;i<5;i++){const patch=new THREE.Mesh(new THREE.CircleGeometry(.07,5),mat(0x20242a));patch.position.set(Math.sin(i*1.25)*.19,Math.cos(i*1.25)*.13,Math.cos(i*1.25)*.12);patch.lookAt(patch.position.clone().multiplyScalar(3));ball.add(patch)}scene.add(ball);ball.position.set(0,.24,0);let owner=active,vel=new THREE.Vector3(),started=false,paused=false,wide=false,scoreA=0,scoreB=0,elapsed=0,yaw=0,pitch=.24,joyX=0,joyY=0,sprinting=false;
+const $=id=>document.getElementById(id);function score(){ $('score').textContent=scoreA+' : '+scoreB}
+function reset(){ball.position.set(0,.24,0);vel.set(0,0,0);owner=active;players.forEach(p=>p.root.position.set(p.home.x,0,p.home.z));}
+function kick(dir,power,lift=2){owner=null;vel.copy(dir).normalize().multiplyScalar(power);vel.y=lift}
+function shoot(){if(!started||paused)return;if(ball.position.distanceTo(active.root.position)>3.5&&owner!==active)return;const d=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw));kick(d,24,2.5+(pitch-.24)*5)}
+function pass(){if(!started||paused)return;let mate=players.filter(p=>p.team==='rm'&&p!==active).sort((a,b)=>a.root.position.distanceTo(active.root.position)-b.root.position.distanceTo(active.root.position))[0];if(mate)kick(new THREE.Vector3(mate.root.position.x-ball.position.x,0,mate.root.position.z-ball.position.z),16,1.2)}
+function switchP(){const q=players.filter(p=>p.team==='rm'&&p.role!=='GK').sort((a,b)=>a.root.position.distanceTo(ball.position)-b.root.position.distanceTo(ball.position))[0];if(q){active.root.position.copy(q.root.position);active.root.position.y=0;active.yaw=q.yaw}}
+function update(dt){elapsed+=dt;$('clock').textContent=String(Math.floor(elapsed/60)).padStart(2,'0')+':'+String(Math.floor(elapsed%60)).padStart(2,'0');
+let sx=joyX,sz=joyY;if(Math.abs(sx)+Math.abs(sz)>.05){let d=new THREE.Vector3(Math.cos(yaw)*sx-Math.sin(yaw)*sz,0,-Math.sin(yaw)*sx-Math.cos(yaw)*sz);active.root.position.addScaledVector(d,(sprinting?10.5:7.2)*dt);active.yaw=Math.atan2(-d.x,-d.z)}
+active.root.position.x=THREE.MathUtils.clamp(active.root.position.x,-32,32);active.root.position.z=THREE.MathUtils.clamp(active.root.position.z,-50,50);
+for(const p of players){if(p===active)continue;let isRM=p.team==='rm',bx=ball.position.x,bz=ball.position.z;let target;if(p.role==='GK')target=new THREE.Vector3(THREE.MathUtils.clamp(bx*.12,-3,3),0,isRM?-46:46);else if((isRM&&owner?.team==='bar')||(!isRM&&owner?.team==='rm')||!owner){target=new THREE.Vector3(bx+(isRM?2:-2),0,bz+(isRM?2:-2))}else target=new THREE.Vector3(p.home.x+bx*.12,0,p.home.z+bz*.06);let delta=target.sub(p.root.position),dist=delta.length();if(dist>.2){delta.normalize();p.root.position.addScaledVector(delta,Math.min(dist,(isRM?6.2:6.7)*dt));p.yaw=Math.atan2(-delta.x,-delta.z)}}
+for(const p of players){let moving=p===active?Math.abs(sx)+Math.abs(sz)>.1:p.root.position.distanceTo(new THREE.Vector3(p.home.x,0,p.home.z))>.5;p.phase+=dt*(moving?10:2);p.legs[0].rotation.x=Math.sin(p.phase)*.65*(moving?1:0);p.legs[1].rotation.x=-Math.sin(p.phase)*.65*(moving?1:0);p.arms[0].rotation.x=-Math.sin(p.phase)*.25*(moving?1:0);p.arms[1].rotation.x=Math.sin(p.phase)*.25*(moving?1:0)}
+if(owner){const d=new THREE.Vector3(-Math.sin(owner.yaw),0,-Math.cos(owner.yaw));ball.position.set(owner.root.position.x+d.x*.8,.24,owner.root.position.z+d.z*.8)}else{vel.y-=9.8*dt;ball.position.addScaledVector(vel,dt);if(ball.position.y<.24){ball.position.y=.24;vel.y=Math.max(0,-vel.y*.3);vel.x*=.985;vel.z*=.985}if(vel.length()<7){let near=players.sort((a,b)=>a.root.position.distanceTo(ball.position)-b.root.position.distanceTo(ball.position))[0];if(near&&near.root.position.distanceTo(ball.position)<1.3)owner=near}if(Math.abs(ball.position.x)>33){ball.position.x=Math.sign(ball.position.x)*33;vel.x*=-.5}if(Math.abs(ball.position.z)>53){if(Math.abs(ball.position.x)<3.8){if(ball.position.z<0)scoreA++;else scoreB++;score();reset()}else{ball.position.z=Math.sign(ball.position.z)*53;vel.z*=-.5}}}
+}
+function cameraUpdate(dt){const p=active.root.position;const target=new THREE.Vector3(p.x+Math.sin(yaw)*10,p.y+4.6,p.z+Math.cos(yaw)*10);camera.position.lerp(target,1-Math.exp(-7*dt));camera.lookAt(p.x-Math.sin(yaw)*5,p.y+1.3+(pitch-.24)*7,p.z-Math.cos(yaw)*5)}
+let last=performance.now();function frame(t){requestAnimationFrame(frame);let dt=Math.min((t-last)/1000,.04);last=t;if(started&&!paused)update(dt);cameraUpdate(dt);renderer.render(scene,camera)}camera.position.set(0,48,78);camera.lookAt(0,0,0);requestAnimationFrame(frame);
+$('play').onclick=()=>{$('menu').classList.add('hidden');started=true;paused=false};$('pauseBtn').onclick=()=>{if(!started)return;paused=!paused;$('pause').classList.toggle('hidden',!paused)};$('resume').onclick=()=>{$('pause').classList.add('hidden');paused=false};$('home').onclick=()=>{started=false;paused=false;elapsed=0;scoreA=scoreB=0;score();$('clock').textContent='00:00';$('pause').classList.add('hidden');$('menu').classList.remove('hidden');reset()};$('shoot').onclick=shoot;$('pass').onclick=pass;$('switch').onclick=switchP;$('sprint').onpointerdown=()=>sprinting=true;$('sprint').onpointerup=$('sprint').onpointercancel=()=>sprinting=false;$('camBtn').onclick=()=>wide=!wide;
+const joy=$('joy'),knob=$('knob');let joyId=null;function joyMove(e){let r=joy.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),max=r.width*.34,len=Math.hypot(dx,dy),k=Math.min(1,max/Math.max(1,len));joyX=dx*k/max;joyY=-dy*k/max;knob.style.transform='translate('+dx*k+'px,'+dy*k+'px)'}function joyStop(){joyId=null;joyX=joyY=0;knob.style.transform=''}joy.onpointerdown=e=>{joyId=e.pointerId;joy.setPointerCapture(e.pointerId);joyMove(e)};joy.onpointermove=e=>{if(e.pointerId===joyId)joyMove(e)};joy.onpointerup=joy.onpointercancel=joyStop;
+let lookId=null,lx=0,ly=0;renderer.domElement.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&e.clientX>innerWidth*.34){lookId=e.pointerId;lx=e.clientX;ly=e.clientY}});renderer.domElement.addEventListener('pointermove',e=>{if(e.pointerId===lookId){yaw-=(e.clientX-lx)*.006;pitch=THREE.MathUtils.clamp(pitch+(e.clientY-ly)*.004,-.12,.7);lx=e.clientX;ly=e.clientY}});renderer.domElement.addEventListener('pointerup',()=>lookId=null);renderer.domElement.addEventListener('pointercancel',()=>lookId=null);
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>
