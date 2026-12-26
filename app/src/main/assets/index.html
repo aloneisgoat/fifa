@@ -31,6 +31,46 @@
 #miniWrap{width:clamp(110px,17vw,142px);bottom:8px;padding:3px 5px}#miniWrap .miniLabel{font-size:6px}#hint{display:none}
 }
 @media(max-height:500px){#playerCard,#opponentCard{top:47px;bottom:auto}#joy{width:96px;height:96px}#knob{left:25px;top:25px;width:46px;height:46px}.joyArrow.up{left:43px}.joyArrow.down{left:43px}.joyArrow.left{top:43px}.joyArrow.right{top:43px}#buttons{grid-template-rows:repeat(4,41px)}#buttons button{width:45px;height:45px}#buttons #shoot{width:55px;height:55px}#miniWrap{width:110px}}
+
+/* Phone-first kickoff menu: the primary Play button remains visible on small screens. */
+@media (max-width:700px) {
+  #menu { padding:8px; overflow-y:auto; }
+  #menu .card {
+    width:min(340px,calc(100vw - 16px));
+    max-height:calc(100dvh - 16px);
+    overflow-y:auto;
+    padding:clamp(10px,2.5vh,16px) clamp(12px,4vw,18px);
+    border-radius:16px;
+  }
+  #menu .card > .eyebrow:first-child { font-size:8px; letter-spacing:.13em; }
+  #menu .card h1 { font-size:clamp(30px,8vw,42px); line-height:.88; margin:8px 0; }
+  #menu .card p { font-size:10px; line-height:1.28; margin:6px 0; }
+  #menu .teams { gap:12px; margin:9px 0; font-size:9px; }
+  #menu .crest { width:34px; height:34px; font-size:10px; }
+  #menu #play {
+    display:block; width:100%; min-height:44px;
+    padding:11px 14px; margin:5px 0;
+    border-radius:10px; font-size:12px;
+  }
+  #menu .card p.eyebrow { font-size:7px; letter-spacing:.12em; margin:5px 0 0; }
+}
+@media (max-width:900px) and (max-height:520px) {
+  #menu { padding:4px; }
+  #menu .card {
+    width:min(320px,calc(100vw - 8px));
+    max-height:calc(100dvh - 8px);
+    padding:7px 12px;
+    border-radius:13px;
+  }
+  #menu .card > .eyebrow:first-child { font-size:7px; letter-spacing:.1em; }
+  #menu .card h1 { font-size:27px; margin:4px 0; line-height:.86; }
+  #menu .card p { font-size:9px; line-height:1.18; margin:4px 0; }
+  #menu .teams { gap:10px; margin:5px 0; font-size:8px; }
+  #menu .crest { width:28px; height:28px; font-size:9px; }
+  #menu #play { min-height:36px; padding:8px 12px; margin:3px 0; font-size:11px; }
+  #menu .card p.eyebrow { font-size:6px; margin-top:3px; }
+}
+
 </style></head><body><div id="game"></div>
 <div id="hud"><div class="competition"><span class="star">✦</span><span>EL CLÁSICO</span><small>LIVE MATCH</small></div><div class="scoreline"><span class="teamcode">RMA</span><b id="score">0 : 0</b><span class="teamcode">BAR</span></div><span id="clock">00:00</span></div>
 <div id="brand">EL CLÁSICO 3D <small>FOOTBALL</small></div>
